@@ -1,0 +1,23 @@
+# Local Supabase config (copy from config.example.js)
+config.js
+
+# Environment
+.env
+.env.local
+
+# Dependencies
+node_modules
+
+# Vercel
+.vercel
+
+# Python test artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
